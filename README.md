@@ -1,3 +1,35 @@
+# IDMIL bibliography
+
+> **Notice (December 2026): read this first**
+>
+> - The lab's references now live in **one file: [`idmil.bib`](idmil.bib)** on the `main` branch.
+> - The file was renamed from `reference_2024.bib` to `idmil.bib` on `main` on 21 March 2024. The curated copy on the `new-references` branch kept the old name until this consolidation (December 2026).
+> - `idmil.bib` now has the content and citation keys of `reference_2024.bib`. The March 2024 version of `idmil.bib` used different keys (for example `schnell_introducing_2002` instead of `schnell2002introducing`).
+> - For NIME 2027, the plan is to tag a snapshot of `idmil.bib` at the submission and camera-ready milestones, so each paper can point to the exact version it was written with.
+> - **Use `idmil.bib` from now on.** `reference_2024.bib` is no longer updated.
+> - To link it in Overleaf (New file, then From External URL), use: `https://raw.githubusercontent.com/IDMIL/IDMIL_bib/main/idmil.bib`
+> - If you need the exact old file, it is kept at the tag `pre-consolidation-new-references`.
+
+## Interim rules (until the workflow is reworked)
+
+1. `idmil.bib` is the only bibliography file. Do not add new entries to `new_references.bib`; it is being retired.
+2. Nobody commits directly to `main`. Every change goes through a pull request, approved by someone who currently works in the lab.
+3. Follow the rubric below for citation keys, `@string` names and entry format.
+
+### How to propose a change (VS Code for the Web)
+
+- **Step 1**: Open this repository's page on GitHub (the `main` branch).
+- **Step 2**: Press the "." (dot) key on your keyboard to open Visual Studio Code for the Web.
+- **Step 3**: Edit `idmil.bib`, adding or editing your references in the formats explained in the rubric below.
+- **Step 4**: Click the "Source Control" icon ![source control icon](/img/source-control-icon.png) on the left tool bar.
+- **Step 5**: Write a short message explaining your changes and click "Commit & Push". Do not commit directly to `main`: when VS Code asks, choose to **create a new branch**.
+![Commit and push on Visual Studio Code for the Web](/img/commit.png)
+- **Step 6**: Open a pull request from your new branch into `main` and ask someone currently in the lab to review it.
+
+The `thesis_bibs/` folder holds the bibliography file used by each lab thesis. It is kept as it is.
+
+---
+
 # Rubric for IDMIL Bibliography Formation:
 
 **We have the new [IDMIL bib bot](https://chatgpt.com/g/g-kXkMsUgjT-idmil-bib-bot). Try it and let us know its errors!** 
